@@ -28,7 +28,7 @@ const CONFIG = {
   audio: 'song.mp3',
   photos: null,              // null = يدور على photo1 و photo2 ... لوحده
   maxPhotos: 100,
-  wordsPerLine: 4,
+  wordsPerLine: 9999,
   paragraphGap: true,
   audioFallbackSeconds: 41
 };
